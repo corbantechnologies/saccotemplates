@@ -2,11 +2,11 @@
 
 Website templates for Wananchi Mali client SACCOs.
 
-## landing/
+## Landing page
 
 A one-page, neutral landing page: SACCO name, tagline, a link to the member portal, and optional contacts.
 
-Deploy on Vercel with **Root Directory = `landing`**, then set these environment variables:
+Import the repo on Vercel (no build settings needed), then set these environment variables:
 
 | Variable | Required | Example |
 | --- | --- | --- |
@@ -20,4 +20,4 @@ Deploy on Vercel with **Root Directory = `landing`**, then set these environment
 
 The page is built statically, so redeploy after changing a variable. Later these values will come from the SACCO's API settings.
 
-Local: `cd landing && cp .env.example .env.local && npm install && npm run dev`.
+Local: `cp .env.example .env.local && npm install && npm run dev`.
